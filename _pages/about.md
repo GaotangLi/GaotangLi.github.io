@@ -18,6 +18,8 @@ I'm a third-year Ph.D. student in Computer Science at University of Illinois Urb
 
 I study how to **scale** large language models to advance their reasoning and agentic capabilities. My research interests lie broadly in language modeling and post-training, with a current focus on **model architectures**.
 
+<p style="color: #b42318;">I am open to exploring internship and full-time opportunities in 2027.</p>
+
 <!-- My current research interests center on **scaling** foundation models toward stronger reasoning and agentic capabilities. My past work spans a broad spectrum of **post-training**, including learning ([SFT-loss](https://arxiv.org/abs/2510.00526), [Open-ended RL](https://arxiv.org/abs/2605.10899)), judging ([RM-R1](https://arxiv.org/abs/2505.02387), [Open-ended RL](https://arxiv.org/abs/2605.10899)), and inferencing ([JuICE](https://www.arxiv.org/abs/2503.10996)). I am especially drawn to two complementary research styles: (1) conducting deep analysis to uncover new insights that challenge established conventions, and (2) training larger and more capable models through heavy engineering. More recently, I have also become interested in language modeling and new paradigms for model reasoning. -->
 
 
@@ -33,15 +35,17 @@ You can call me as Oliver. If you would like to chat with me about anything (e.g
 
 <div class="pubs show-featured" id="pubs" markdown="1">
 
+<!--
 (\* denotes equal contribution)
 {: .pub-note}
+-->
 
 <!-- **2026** -->
 
 <!-- ## Language Models and Agents -->
 
 * {: .featured .selected} [Multi-Branch Transformer](https://arxiv.org/abs/2611.19800)<br> 
-**Gaotang Li**, Lingjie Chen, Chunyuan Deng, Zhiwei Xu, Hongzheng Chen, Christopher De Sa, Jingrui He, Yingheng Wang, Hanghang Tong<br>
+**Gaotang Li**, Lingjie Chen, Chunyuan Deng, Zhiwei Xu, Hongzheng Chen, Christopher De Sa, Jingrui He, Yingheng Wang<sup>†</sup>, Hanghang Tong<sup>†</sup><br>
 *Manuscript 2026*<br> 
 [[PDF](https://arxiv.org/pdf/2611.19800)] [[Code](https://github.com/GaotangLi/Multi-Branch-Transformer)] [[HuggingFace](https://huggingface.co/collections/gaotang/multi-branch-transformer)] [[Project Page](https://gaotangli.github.io/project_page/Multi-Branch-Transformer/)] [[Tweet](https://x.com/GaotangLi/status/2122718169378730253)]<br>
 
